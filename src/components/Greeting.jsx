@@ -34,7 +34,7 @@ export default function Greeting() {
       </h2>
 
       <div className="text-body-dark" style={{ marginTop: '2rem', textAlign: 'center', maxWidth: '700px', margin: '2rem auto 0', fontSize: '1.05rem' }}>
-        Dengan segala kerendahan hati, melalui pesan ini saya menyertakan form RSVP ini. Saya mendoakan kelancaran menuju hari H.
+        Dengan segala kerendahan hati, melalui pesan ini saya ingin menyatakan, bahwa:
       </div>
     </div>
   );
