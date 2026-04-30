@@ -30,7 +30,7 @@ export default function Greeting() {
       <div className="divider-line" style={{ height: '30px' }}></div>
 
       <h2 className="statement-text">
-        <strong>ASSALAMU'ALAIKUM WR. WB.</strong> TERIMA KASIH ATAS UNDANGAN YANG LUAR BIASA INI. MENDENGAR KABAR BAHAGIA DARI KALIAN BERDUA ADALAH <strong>SEBUAH KEGEMBIRAAN</strong> BESAR.
+        <strong>ASSALAMU'ALAIKUM WR. WB.</strong> TERIMA KASIH ATAS UNDANGAN YANG TELAH DISAMPAIKAN INI. MENDENGAR KABAR BAHAGIA DARI KALIAN BERDUA ADALAH <strong>SEBUAH KEGEMBIRAAN</strong> BESAR.
       </h2>
 
       <div className="text-body-dark" style={{ marginTop: '2rem', textAlign: 'center', maxWidth: '700px', margin: '2rem auto 0', fontSize: '1.05rem' }}>
