@@ -29,7 +29,7 @@ export default function Wishes() {
         </div>
 
         <div className="signature-stamp">
-          <span>With love,</span>
+          <span>Sincerely,</span>
           <div className="script-name">Ricky</div>
         </div>
       </div>
